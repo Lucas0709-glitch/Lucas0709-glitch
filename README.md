@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá, eu sou Lucas 👋
 
-<!--
-**Lucas0709-glitch/Lucas0709-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas no Senac, com foco em **back-end com Python**. Também crio **landing pages para pequenos negócios**.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python · FastAPI · SQLAlchemy · SQLite · HTML · CSS · JavaScript · Git · GitHub
+
+## 🚀 Projetos em destaque
+
+- [**API de E-commerce**](https://github.com/Lucas0709-glitch/Projeto-ecommerce_api): API REST feita com Python, FastAPI e SQLAlchemy
+- [**Landing Page de Nutricionista**](https://github.com/Lucas0709-glitch/landing-page-nutricionista): site responsivo com formulário de contato · [ver no ar](https://camila-rocha-nutri.netlify.app/)
+- [**Onde Parei**](https://github.com/Lucas0709-glitch/onde-parei): site para registrar leituras e continuar de onde parei
+
+## 💼 Precisa de um site?
+
+Faço landing pages para pequenos negócios, com visual limpo, boa leitura no celular e botão de contato. Fale comigo e peça um orçamento.
+
+## 📫 Contato
+
+- LinkedIn: [linkedin.com/in/lucas-santos-77ba6b292/]
+- E-mail: [santosl901@yahoo.com]
