@@ -20,4 +20,4 @@ Faço landing pages para pequenos negócios, com visual limpo, boa leitura no ce
 
 - LinkedIn: [linkedin.com/in/lucas-santos-77ba6b292/](https://www.linkedin.com/in/lucas-santos-77ba6b292/)
 - E-mail: santosl901@yahoo.com
-- Portfólio: [https://lucas-dev-web.netlify.app/]
+- Portfólio: https://lucas-dev-web.netlify.app/
