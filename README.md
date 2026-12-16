@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner-lucas.png" alt="Lucas, desenvolvedor web" width="100%">
+</p>
+
 # Olá, eu sou Lucas 👋
 
 Estudante de Análise e Desenvolvimento de Sistemas no Senac, com foco em **back-end com Python**. Também crio **landing pages para pequenos negócios**.
